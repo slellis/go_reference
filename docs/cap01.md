@@ -158,18 +158,17 @@ termina. É a forma mais segura de não esquecer arquivos abertos.
 
 Para o seu projeto Sigma, você tem dois caminhos:
 
-**Caminho A (Tudo na mesma pasta):**
+- **Caminho A (Tudo na mesma pasta)**:
+    - Pasta: `sigma/`
+    - Arquivos: `main.go`, `lex.go`, sintatico.go`.
+    - **Todos** declaram: `package main`.
+    - Resultado: Um único executável `sigma.exe`.
 
-*       Pasta: `sigma/`
-*       Arquivos: `main.go`, `lex.go`, sintatico.go`.
-*       **Todos** declaram: `package main`.
-*       Resultado: Um único executável `sigma.exe`.
 
-**Caminho B (Organizado por pastas):**
-
-*       Pasta raiz: `sigma/` (contém main.go como `package main`).
-*       Subpasta: `sigma/lexer/` (contém arquivos como `package lexer`).
-*       Resultado: O `main` importa o `lexer` para usar suas funções.
+- **Caminho B (Organizado por pastas):**
+    - Pasta raiz: `sigma/` (contém main.go como `package main`).
+    - Subpasta: `sigma/lexer/` (contém arquivos como `package lexer`).
+    - Resultado: O `main` importa o `lexer` para usar suas funções.
 
 ### 📝 Dicionário Rápido
 
